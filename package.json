@@ -1,0 +1,9 @@
+{
+  "name": "deploy-to-vercel-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Workspace TypeScript configuration matrix helper for deploy-to-vercel",
+  "dependencies": {
+    "deploy-config-resolver": "4.0.0"
+  }
+}
